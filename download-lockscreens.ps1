@@ -49,7 +49,7 @@ $files.ForEach({
         }
     }
 
-    $destination_path = $destination_folder + $image_name + ".jpg"
+    $destination_path = Join-Path -Path $destination_folder -ChildPath ($image_name + ".jpg")
     Copy-Item -Path $file_path -Destination $destination_path
     $copied_count = $copied_count + 1
 })
